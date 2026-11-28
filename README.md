@@ -10,6 +10,7 @@ Personal portfolio website for **dropt1m** showcasing live web platforms, AI too
 - **HolyLand Store** — https://holyland-store.dropt1m.workers.dev/
 - **Forge3D Studio** — https://github.com/dropt1mx0/Forge3D-Studio
 - **Monolith Detailing** — https://dropt1mx0.github.io/monolith-detailing/
+- **ShieldGuard Pest Solutions** — https://dropt1mx0.github.io/shieldguard-pest-solutions/
 
 ## Development
 ```bash

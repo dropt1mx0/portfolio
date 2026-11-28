@@ -3,6 +3,7 @@ import decompflowShot from '../assets/screenshots/decompflow.png';
 import holylandShot from '../assets/screenshots/holyland.png';
 import forge3dShot from '../assets/screenshots/forge3d.png';
 import monolithShot from '../assets/screenshots/monolith.png';
+import shieldguardShot from '../assets/screenshots/shieldguard.png';
 
 export type Lang = 'ru' | 'en';
 
@@ -187,6 +188,38 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/dropt1mx0/monolith-detailing',
     accent: '#ea580c',
     badgeText: { ru: 'САЙТ №5 · LIVE', en: 'SITE #5 · LIVE' },
+  },
+  {
+    id: 'shieldguard',
+    index: '06',
+    name: 'ShieldGuard Pest',
+    screenshot: shieldguardShot,
+    category: { ru: 'Web · Illustrated Brand Landing', en: 'Web · Illustrated Brand Landing' },
+    tagline: {
+      ru: 'Иллюстрированный лендинг сервиса защиты от вредителей (Остин, Техас) со scroll-анимацией',
+      en: 'Illustrated US pest-control & premise treatment landing page with scroll-driven spray chase',
+    },
+    description: {
+      ru: 'Выразительный сайт для ShieldGuard Pest Solutions: интерактивная скролл-сцена со спреем, интерактивный подбор проблемы Problem Finder, карта сервисной зоны Центрального Техаса и запись на бесплатную инспекцию.',
+      en: 'Playful illustrated site for ShieldGuard Pest Solutions featuring a scroll-driven spray-can chase animation, interactive Problem Finder, Greater Austin service coverage, and free inspection booking.',
+    },
+    highlights: {
+      ru: [
+        'Scroll-driven анимация погони со спреем и FX-тумблер',
+        'Интерактивный Problem Finder и калькулятор инспекции',
+        'Адаптивные SVG-иллюстрации и плавные переходы',
+      ],
+      en: [
+        'Scroll-driven spray-can chase & FX toggle',
+        'Interactive Problem Finder & inspection booking',
+        'Custom SVG illustrations & layered transitions',
+      ],
+    },
+    stack: ['React 19', 'TypeScript', 'Vite 7', 'Scroll FX', 'SVG Art'],
+    liveUrl: 'https://dropt1mx0.github.io/shieldguard-pest-solutions/',
+    githubUrl: 'https://github.com/dropt1mx0/shieldguard-pest-solutions',
+    accent: '#15803d',
+    badgeText: { ru: 'САЙТ №6 · LIVE', en: 'SITE #6 · LIVE' },
   },
 ];
 
