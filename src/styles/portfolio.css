@@ -1569,6 +1569,10 @@ textarea {
     align-items: center;
   }
 
+  .hero-handnote-wrap {
+    margin-left: 0;
+  }
+
   .hero-stickers {
     flex-direction: row;
     flex-wrap: wrap;
@@ -1594,10 +1598,125 @@ textarea {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 720px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .section-header {
+    padding: 18px 16px 0;
+  }
+
   .header-inner {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+    gap: 12px;
+    padding-bottom: 14px;
+  }
+
+  .brand-link {
+    align-self: flex-start;
+  }
+
+  .section-nav {
+    width: 100%;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .nav-home-btn {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .nav-pill-link {
+    font-size: 0.68rem;
+    letter-spacing: 0.03em;
+    padding: 6px 9px;
+    white-space: nowrap;
+  }
+
+  .lang-toggle-btn {
+    margin-left: 0;
+    padding: 5px 8px;
+    font-size: 0.68rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .hero-grid {
+    padding-top: 22px;
+    padding-bottom: 24px;
+    gap: 18px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.6rem, 12vw, 3.4rem);
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.96rem;
+    margin-bottom: 16px;
+  }
+
+  .hero-handnote {
+    font-size: 1.45rem;
+  }
+
+  .hero-mascot-wrap {
+    min-height: 295px;
+  }
+
+  .hero-speech-bubble {
+    width: 196px;
+    height: 142px;
+    margin-bottom: -18px;
+    margin-left: 0;
+  }
+
+  .bubble-text {
+    font-size: 1.42rem;
+    padding: 0 18px 8px 22px;
+  }
+
+  .hero-bot-svg {
+    width: 196px;
+  }
+
+  .hero-stickers {
+    gap: 12px;
+    padding-top: 4px;
+  }
+
+  .sticker-tag {
+    font-size: 1.35rem;
+    padding: 10px 18px;
+  }
+
+  .sticker-tag--github {
+    min-width: 140px;
+    padding-top: 16px;
+  }
+
+  .sticker-tag--sites {
+    min-width: 165px;
+  }
+
+  .sticker-tag--lab {
+    width: 84px;
+    height: 84px;
+    font-size: 1.12rem;
+  }
+
+  .cloud-bank-svg {
+    height: 95px;
+  }
+
+  .coral-cloud-strip {
+    height: 68px;
   }
 
   .projects-grid,
