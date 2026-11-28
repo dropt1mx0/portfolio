@@ -1,0 +1,208 @@
+import { Lang } from './projects';
+
+export const COPY: Record<
+  Lang,
+  {
+    nav: { projects: string; about: string; contact: string };
+    hero: {
+      greeting: string;
+      subtitle: string;
+      cta: string;
+      handNote: string;
+      bubbleTop: string;
+      bubbleBottom: string;
+      tagGithub: string;
+      tagSites: string;
+      tagLab: string;
+    };
+    projects: {
+      heading: string;
+      subheading: string;
+      allSitesLabel: string;
+      openSite: string;
+      viewGithub: string;
+      loadInMonitor: string;
+      activeInMonitor: string;
+      notesTitle: string;
+      moreOssTitle: string;
+      moreOssSub: string;
+      allReposBtn: string;
+    };
+    about: {
+      heading: string;
+      lead: string;
+      body: string;
+      stackTitle: string;
+      stacks: { title: string; items: string }[];
+      polaroidCaption: string;
+      polaroidSub: string;
+      githubCta: string;
+    };
+    contact: {
+      heading: string;
+      intro: string;
+      letterTitle: string;
+      letterPart1: string;
+      namePlaceholder: string;
+      letterPart2: string;
+      emailPlaceholder: string;
+      letterPart3: string;
+      msgPlaceholder: string;
+      sendBtn: string;
+      sentTitle: string;
+      sentHint: string;
+      resetBtn: string;
+      validationErr: string;
+      copyEmail: string;
+      copied: string;
+      infoTitle: string;
+      linksTitle: string;
+      location: string;
+      availability: string;
+      footer: string;
+    };
+  }
+> = {
+  ru: {
+    nav: {
+      projects: 'ПРОЕКТЫ',
+      about: 'ОБО МНЕ',
+      contact: 'КОНТАКТ',
+    },
+    hero: {
+      greeting: 'Привет!',
+      subtitle:
+        'dropt1m — разработчик и инженер продуктов. Место, где оживают веб-платформы, AI-инструменты, Telegram-экосистемы и 3D-движки на Rust.',
+      cta: 'Написать',
+      handNote: 'Есть идея? Го кодить!',
+      bubbleTop: 'Код, дизайн и',
+      bubbleBottom: 'чистый крафт!',
+      tagGithub: 'GitHub',
+      tagSites: 'Мои сайты',
+      tagLab: 'Rust & AI',
+    },
+    projects: {
+      heading: 'Проекты и сайты',
+      subheading:
+        'Кликай по карточкам или переключай экраны прямо в мониторе — у каждого проекта живая ссылка и исходный код.',
+      allSitesLabel: 'Избранные проекты',
+      openSite: 'Открыть сайт',
+      viewGithub: 'GitHub',
+      loadInMonitor: 'Показать в мониторе',
+      activeInMonitor: 'Сейчас на экране',
+      notesTitle: 'Фишки проекта',
+      moreOssTitle: 'Ещё на GitHub',
+      moreOssSub: 'Дополнительные утилиты, AI-скиллы и Telegram-боты в открытом доступе:',
+      allReposBtn: 'Все репозитории',
+    },
+    about: {
+      heading: 'Кто такой dropt1m',
+      lead: 'Что нужно, чтобы идея превратилась в живой продукт? Точная архитектура, смелый визуал и упорство до последней строчки.',
+      body: 'Я проектирую и собираю проекты полного цикла — от edge-сайтов на Cloudflare Workers и Web3-экосистем в Telegram до автономных AI-агентов для реверс-инжиниринга и нативных 3D-приложений на Rust.',
+      stackTitle: 'Основной стек',
+      stacks: [
+        { title: 'Frontend & Web', items: 'React 19 · TypeScript · CSS Systems · Vite · Cloudflare Workers' },
+        { title: 'Backend & Bots', items: 'Python · FastAPI · Aiogram 3 · SQLAlchemy · TON Connect' },
+        { title: 'AI & Automation', items: 'LangGraph · DeepSeek · Ghidra MCP · Playwright' },
+        { title: 'Systems & 3D', items: 'Rust 2024 · wgpu · WGSL Shaders · egui / eframe' },
+      ],
+      polaroidCaption: 'dropt1m — indie builder',
+      polaroidSub: 'Web · AI · Rust · TON',
+      githubCta: 'Профиль GitHub',
+    },
+    contact: {
+      heading: 'Связаться',
+      intro: 'Открыт к интересным проектам, коллаборациям и разработке под ключ. Отправь письмо прямо из конверта!',
+      letterTitle: 'Дорогой dropt1m...',
+      letterPart1: 'Меня зовут',
+      namePlaceholder: 'твоё имя',
+      letterPart2: ', можешь ответить мне на',
+      emailPlaceholder: 'email@domain.com',
+      letterPart3: '. Я хотел бы обсудить:',
+      msgPlaceholder: 'расскажи про сайт, бота, AI-инструмент или идею...',
+      sendBtn: 'ОТПРАВИТЬ',
+      sentTitle: 'Письмо запечатано!',
+      sentHint: 'Почтовый клиент должен открыться с готовым черновиком. Также можно скопировать адрес справа.',
+      resetBtn: 'Написать ещё',
+      validationErr: 'Заполни имя, почту и пару слов о задаче.',
+      copyEmail: 'Копировать email',
+      copied: 'Скопировано!',
+      infoTitle: 'Контакты',
+      linksTitle: 'Площадки и проекты',
+      location: 'Remote · Worldwide',
+      availability: 'Открыт к новым проектам',
+      footer: '© 2026 dropt1m · Все ссылки ведут на реальные проекты.',
+    },
+  },
+  en: {
+    nav: {
+      projects: 'PROJECTS',
+      about: 'ABOUT',
+      contact: 'CONTACT',
+    },
+    hero: {
+      greeting: 'Hello!',
+      subtitle:
+        'dropt1m is a full-stack & systems developer. The place where web platforms, AI studios, Telegram ecosystems & Rust 3D engines come to life.',
+      cta: 'Contact',
+      handNote: 'Need a builder? Let’s talk!',
+      bubbleTop: 'Pure craft,',
+      bubbleBottom: 'zero shortcuts!',
+      tagGithub: 'GitHub',
+      tagSites: 'Live Sites',
+      tagLab: 'Rust & AI',
+    },
+    projects: {
+      heading: 'Sites & Projects',
+      subheading:
+        'Switch projects inside the suspended showcase monitor or explore every live site and repository below.',
+      allSitesLabel: 'Featured Works',
+      openSite: 'Open Live Site',
+      viewGithub: 'GitHub',
+      loadInMonitor: 'Preview in Monitor',
+      activeInMonitor: 'On Screen',
+      notesTitle: 'Engineering Notes',
+      moreOssTitle: 'More on GitHub',
+      moreOssSub: 'Additional open-source AI skills, utilities, and Telegram bots:',
+      allReposBtn: 'All Repositories',
+    },
+    about: {
+      heading: 'Meet dropt1m',
+      lead: 'What does it take to turn an ambitious idea into a real product? Crisp architecture, tactile UI, and relentless shipping.',
+      body: 'I design and engineer end-to-end digital products — from edge-hosted storefronts on Cloudflare Workers and TON Web3 ecosystems to autonomous AI reverse-engineering studios and native Rust 3D engines.',
+      stackTitle: 'Core Stack',
+      stacks: [
+        { title: 'Frontend & Web', items: 'React 19 · TypeScript · CSS Systems · Vite · Cloudflare Workers' },
+        { title: 'Backend & Bots', items: 'Python · FastAPI · Aiogram 3 · SQLAlchemy · TON Connect' },
+        { title: 'AI & Automation', items: 'LangGraph · DeepSeek · Ghidra MCP · Playwright' },
+        { title: 'Systems & 3D', items: 'Rust 2024 · wgpu · WGSL Shaders · egui / eframe' },
+      ],
+      polaroidCaption: 'dropt1m — indie builder',
+      polaroidSub: 'Web · AI · Rust · TON',
+      githubCta: 'GitHub Profile',
+    },
+    contact: {
+      heading: 'Contact',
+      intro: 'Open for ambitious builds, collaborations, and product engineering. Drop a note straight into the envelope!',
+      letterTitle: 'Dear dropt1m...',
+      letterPart1: 'My name is',
+      namePlaceholder: 'your name',
+      letterPart2: ', you can mail me back at',
+      emailPlaceholder: 'email@domain.com',
+      letterPart3: '. I would like to:',
+      msgPlaceholder: 'tell me about your site, bot, AI tool, or idea...',
+      sendBtn: 'SEND',
+      sentTitle: 'Sealed & Stamped!',
+      sentHint: 'Your mail app should open with the pre-filled brief. You can also copy the email address on the right.',
+      resetBtn: 'Write another',
+      validationErr: 'Please fill in your name, email, and a short message.',
+      copyEmail: 'Copy email',
+      copied: 'Copied!',
+      infoTitle: 'Direct',
+      linksTitle: 'Links & Live Sites',
+      location: 'Remote · Worldwide',
+      availability: 'Available for projects',
+      footer: '© 2026 dropt1m · Every link points to a live site or repository.',
+    },
+  },
+};
