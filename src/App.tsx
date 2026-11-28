@@ -313,77 +313,83 @@ export const App: React.FC = () => {
           <div className="projects-grid">
             {PROJECTS.map((proj, idx) => {
               const isSelected = idx === selectedIdx;
+              const isWide = PROJECTS.length % 2 === 1 && idx === PROJECTS.length - 1;
               return (
                 <article
                   key={proj.id}
-                  className={`project-card ${isSelected ? 'is-selected' : ''}`}
+                  className={`project-card ${isSelected ? 'is-selected' : ''} ${
+                    isWide ? 'project-card--wide' : ''
+                  }`}
                 >
-                  <div>
-                    <button
-                      type="button"
-                      className="project-card-thumb"
-                      onClick={() => selectAndScrollToMonitor(idx)}
-                      aria-label={`${proj.name} preview`}
-                    >
-                      <img
-                        src={proj.screenshot}
-                        alt={`${proj.name} preview`}
-                      />
-                    </button>
-                    <div className="project-card-top">
-                      <span className="project-index">{proj.index}</span>
-                      <span className="project-cat">{proj.category[lang]}</span>
-                    </div>
-                    <h4 className="project-card-name" style={{ marginTop: 12 }}>
-                      {proj.name}
-                    </h4>
-                    <p className="project-card-desc" style={{ marginTop: 8 }}>
-                      {proj.description[lang]}
-                    </p>
-                  </div>
+                  <button
+                    type="button"
+                    className="project-card-thumb"
+                    onClick={() => selectAndScrollToMonitor(idx)}
+                    aria-label={`${proj.name} preview`}
+                  >
+                    <img
+                      src={proj.screenshot}
+                      alt={`${proj.name} preview`}
+                    />
+                  </button>
 
-                  <div>
-                    <div className="project-card-stack">
-                      {proj.stack.map((tech) => (
-                        <span key={tech} className="stack-chip">
-                          {tech}
-                        </span>
-                      ))}
+                  <div className="project-card-body">
+                    <div>
+                      <div className="project-card-top">
+                        <span className="project-index">{proj.index}</span>
+                        <span className="project-cat">{proj.category[lang]}</span>
+                      </div>
+                      <h4 className="project-card-name" style={{ marginTop: 12 }}>
+                        {proj.name}
+                      </h4>
+                      <p className="project-card-desc" style={{ marginTop: 8 }}>
+                        {proj.description[lang]}
+                      </p>
                     </div>
 
-                    <div className="project-card-actions" style={{ marginTop: 14 }}>
-                      {proj.liveUrl && (
-                        <a
-                          href={proj.liveUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn-pill btn-pill--coral"
+                    <div>
+                      <div className="project-card-stack">
+                        {proj.stack.map((tech) => (
+                          <span key={tech} className="stack-chip">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+
+                      <div className="project-card-actions" style={{ marginTop: 14 }}>
+                        {proj.liveUrl && (
+                          <a
+                            href={proj.liveUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn-pill btn-pill--coral"
+                          >
+                            <ExternalLink size={14} />
+                            <span>{t.projects.openSite}</span>
+                          </a>
+                        )}
+                        {proj.githubUrl && (
+                          <a
+                            href={proj.githubUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="btn-pill btn-pill--dark"
+                          >
+                            <Github size={14} />
+                            <span>{t.projects.viewGithub}</span>
+                          </a>
+                        )}
+                        <button
+                          type="button"
+                          className="btn-pill btn-pill--outline"
+                          onClick={() => selectAndScrollToMonitor(idx)}
                         >
-                          <ExternalLink size={14} />
-                          <span>{t.projects.openSite}</span>
-                        </a>
-                      )}
-                      {proj.githubUrl && (
-                        <a
-                          href={proj.githubUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn-pill btn-pill--dark"
-                        >
-                          <Github size={14} />
-                          <span>{t.projects.viewGithub}</span>
-                        </a>
-                      )}
-                      <button
-                        type="button"
-                        className="btn-pill btn-pill--outline"
-                        onClick={() => selectAndScrollToMonitor(idx)}
-                      >
-                        <MonitorPlay size={14} />
-                        <span>
-                          {isSelected ? t.projects.activeInMonitor : t.projects.loadInMonitor}
-                        </span>
-                      </button>
+                          <MonitorPlay size={14} />
+                          <span>
+                            {isSelected ? t.projects.activeInMonitor : t.projects.loadInMonitor}
+                          </span>
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </article>

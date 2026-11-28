@@ -2,6 +2,7 @@ import taskhubShot from '../assets/screenshots/taskhub.png';
 import decompflowShot from '../assets/screenshots/decompflow.png';
 import holylandShot from '../assets/screenshots/holyland.png';
 import forge3dShot from '../assets/screenshots/forge3d.png';
+import monolithShot from '../assets/screenshots/monolith.png';
 
 export type Lang = 'ru' | 'en';
 
@@ -154,6 +155,38 @@ export const PROJECTS: ProjectItem[] = [
     githubUrl: 'https://github.com/dropt1mx0/Forge3D-Studio',
     accent: '#38bdf8',
     badgeText: { ru: 'RUST · 3D', en: 'RUST · 3D' },
+  },
+  {
+    id: 'monolith',
+    index: '05',
+    name: 'Monolith Detailing',
+    screenshot: monolithShot,
+    category: { ru: 'Web · Luxury Studio Landing', en: 'Web · Luxury Studio Landing' },
+    tagline: {
+      ru: 'Премиальный лендинг автодетейлинг-ателье с Before/After инспекцией ЛКП и конфигуратором',
+      en: 'Precision auto detailing studio landing with Before/After paint inspection & bay configurator',
+    },
+    description: {
+      ru: 'Тёмный архитектурный сайт для детейлинг-студии в Майами: интерактивный слайдер инспекции ЛКП (CRI 96+), калькулятор пакетов PPF и керамики 9H, модальное бронирование бокса и 6 языков (EN/RU/DE/FR/ES/ZH).',
+      en: 'Dark architectural storefront for a Miami detailing studio featuring an interactive CRI 96+ paint inspection slider, PPF & 9H ceramic package estimator, bay booking modal, and 6-language i18n.',
+    },
+    highlights: {
+      ru: [
+        'Интерактивный Before / After слайдер ЛКП',
+        'Калькулятор пакетов PPF, 9H и полировки',
+        'Полная локализация на 6 языков + бронь бокса',
+      ],
+      en: [
+        'Interactive Before / After paint inspection slider',
+        'Live PPF, Ceramic 9H & paint correction estimator',
+        '6-language i18n & studio bay booking modal',
+      ],
+    },
+    stack: ['React 19', 'TypeScript', 'Vite 7', '6-Lang i18n', 'CSS Tokens'],
+    liveUrl: 'https://dropt1mx0.github.io/monolith-detailing/',
+    githubUrl: 'https://github.com/dropt1mx0/monolith-detailing',
+    accent: '#ea580c',
+    badgeText: { ru: 'САЙТ №5 · LIVE', en: 'SITE #5 · LIVE' },
   },
 ];
 

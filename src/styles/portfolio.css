@@ -843,10 +843,29 @@ textarea {
   padding: 22px 24px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   gap: 14px;
   box-shadow: 0 10px 22px rgba(44, 42, 41, 0.08);
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.project-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  flex: 1;
+}
+
+.project-card--wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.project-card--wide .project-card-thumb {
+  margin-bottom: 0;
 }
 
 .project-card:hover {
@@ -1723,6 +1742,12 @@ textarea {
   .stack-grid,
   .contact-links-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-card--wide {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+    gap: 14px;
   }
 
   .letter-inline-input {
