@@ -1400,6 +1400,12 @@ textarea {
   transform: translateY(-2px);
 }
 
+.letter-send-btn:disabled {
+  opacity: 0.72;
+  cursor: wait;
+  transform: none;
+}
+
 .letter-sent-box {
   padding: 20px 8px;
   text-align: center;

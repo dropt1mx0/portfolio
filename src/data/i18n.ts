@@ -49,10 +49,12 @@ export const COPY: Record<
       letterPart3: string;
       msgPlaceholder: string;
       sendBtn: string;
+      sendingBtn: string;
       sentTitle: string;
       sentHint: string;
       resetBtn: string;
       validationErr: string;
+      sendFailedErr: string;
       copyEmail: string;
       copied: string;
       infoTitle: string;
@@ -121,10 +123,12 @@ export const COPY: Record<
       letterPart3: '. Я хотел бы обсудить:',
       msgPlaceholder: 'расскажи про сайт, бота, AI-инструмент или идею...',
       sendBtn: 'ОТПРАВИТЬ',
-      sentTitle: 'Письмо запечатано!',
-      sentHint: 'Почтовый клиент должен открыться с готовым черновиком. Также можно скопировать адрес справа.',
+      sendingBtn: 'ОТПРАВЛЯЕМ...',
+      sentTitle: 'Письмо отправлено!',
+      sentHint: 'Сообщение ушло напрямую на dropt1m.sup@gmail.com без почтового клиента.',
       resetBtn: 'Написать ещё',
-      validationErr: 'Заполни имя, почту и пару слов о задаче.',
+      validationErr: 'Заполни имя, корректный email и пару слов о задаче.',
+      sendFailedErr: 'Не удалось отправить через форму — скопируй адрес справа и напиши напрямую.',
       copyEmail: 'Копировать email',
       copied: 'Скопировано!',
       infoTitle: 'Контакты',
@@ -192,10 +196,12 @@ export const COPY: Record<
       letterPart3: '. I would like to:',
       msgPlaceholder: 'tell me about your site, bot, AI tool, or idea...',
       sendBtn: 'SEND',
-      sentTitle: 'Sealed & Stamped!',
-      sentHint: 'Your mail app should open with the pre-filled brief. You can also copy the email address on the right.',
+      sendingBtn: 'SENDING...',
+      sentTitle: 'Sealed & Delivered!',
+      sentHint: 'Your message was sent directly to dropt1m.sup@gmail.com without needing a mail client.',
       resetBtn: 'Write another',
-      validationErr: 'Please fill in your name, email, and a short message.',
+      validationErr: 'Please fill in your name, a valid email, and a short message.',
+      sendFailedErr: 'Could not send right now — please copy the email on the right.',
       copyEmail: 'Copy email',
       copied: 'Copied!',
       infoTitle: 'Direct',

@@ -46,6 +46,7 @@ export const App: React.FC = () => {
   const [senderEmail, setSenderEmail] = useState('');
   const [senderMessage, setSenderMessage] = useState('');
   const [formError, setFormError] = useState('');
+  const [sending, setSending] = useState(false);
   const [letterSent, setLetterSent] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
@@ -95,23 +96,64 @@ export const App: React.FC = () => {
       setCopiedEmail(true);
       setTimeout(() => setCopiedEmail(false), 2000);
     } catch {
-      window.location.href = `mailto:${CONTACT_EMAIL}`;
+      const tmp = document.createElement('textarea');
+      tmp.value = CONTACT_EMAIL;
+      tmp.style.position = 'fixed';
+      tmp.style.opacity = '0';
+      document.body.appendChild(tmp);
+      tmp.select();
+      document.execCommand('copy');
+      document.body.removeChild(tmp);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
     }
   };
 
-  const handleSendLetter = (e: React.FormEvent) => {
+  const handleSendLetter = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!senderName.trim() || !senderEmail.trim() || !senderMessage.trim()) {
+    const name = senderName.trim();
+    const email = senderEmail.trim();
+    const message = senderMessage.trim();
+    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+    if (!name || !emailValid || !message) {
       setFormError(t.contact.validationErr);
       return;
     }
+
     setFormError('');
-    const subject = encodeURIComponent(`Portfolio inquiry from ${senderName.trim()}`);
-    const body = encodeURIComponent(
-      `Name: ${senderName.trim()}\nReply to: ${senderEmail.trim()}\n\nMessage:\n${senderMessage.trim()}`
-    );
-    window.open(`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`, '_self');
-    setLetterSent(true);
+    setSending(true);
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: `Portfolio inquiry from ${name}`,
+          _template: 'table',
+        }),
+      });
+
+      const payload = (await response.json().catch(() => null)) as
+        | { success?: string | boolean }
+        | null;
+
+      if (!response.ok || payload?.success === 'false' || payload?.success === false) {
+        throw new Error('FormSubmit rejected request');
+      }
+
+      setLetterSent(true);
+    } catch {
+      setFormError(t.contact.sendFailedErr);
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -568,9 +610,13 @@ export const App: React.FC = () => {
                         {formError && <p className="letter-error">{formError}</p>}
 
                         <div className="letter-submit-row">
-                          <button type="submit" className="letter-send-btn">
+                          <button
+                            type="submit"
+                            className="letter-send-btn"
+                            disabled={sending}
+                          >
                             <Send size={15} />
-                            <span>{t.contact.sendBtn}</span>
+                            <span>{sending ? t.contact.sendingBtn : t.contact.sendBtn}</span>
                           </button>
                         </div>
                       </form>
