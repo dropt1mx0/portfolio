@@ -74,14 +74,14 @@ export const COPY: Record<
     hero: {
       greeting: 'Привет!',
       subtitle:
-        'dropt1m — разработчик и инженер продуктов. Место, где оживают веб-платформы, AI-инструменты, Telegram-экосистемы и 3D-движки на Rust.',
+        'dropt1m — разработчик и инженер продуктов. Место, где оживают веб-платформы, AI-инструменты, Telegram-экосистемы и интерактивные интерфейсы.',
       cta: 'Написать',
       handNote: 'Есть идея? Го кодить!',
       bubbleTop: 'Код, дизайн и',
       bubbleBottom: 'чистый крафт!',
       tagGithub: 'GitHub',
       tagSites: 'Мои сайты',
-      tagLab: 'Rust & AI',
+      tagLab: 'AI & Web3',
     },
     projects: {
       heading: 'Проекты и сайты',
@@ -100,16 +100,16 @@ export const COPY: Record<
     about: {
       heading: 'Кто такой dropt1m',
       lead: 'Что нужно, чтобы идея превратилась в живой продукт? Точная архитектура, смелый визуал и упорство до последней строчки.',
-      body: 'Я проектирую и собираю проекты полного цикла — от edge-сайтов на Cloudflare Workers и Web3-экосистем в Telegram до автономных AI-агентов для реверс-инжиниринга и нативных 3D-приложений на Rust.',
+      body: 'Я проектирую и собираю проекты полного цикла — от edge-сайтов на Cloudflare Workers и Web3-экосистем в Telegram до интерактивных брендовых лендингов и автономных AI-агентов для реверс-инжиниринга.',
       stackTitle: 'Основной стек',
       stacks: [
         { title: 'Frontend & Web', items: 'React 19 · TypeScript · CSS Systems · Vite · Cloudflare Workers' },
         { title: 'Backend & Bots', items: 'Python · FastAPI · Aiogram 3 · SQLAlchemy · TON Connect' },
         { title: 'AI & Automation', items: 'LangGraph · DeepSeek · Ghidra MCP · Playwright' },
-        { title: 'Systems & 3D', items: 'Rust 2024 · wgpu · WGSL Shaders · egui / eframe' },
+        { title: 'Motion & Craft', items: 'Custom SVG Art · Scroll FX · Multi-Lang i18n · Design Tokens' },
       ],
       polaroidCaption: 'dropt1m — indie builder',
-      polaroidSub: 'Web · AI · Rust · TON',
+      polaroidSub: 'Web · AI · Bots · TON',
       githubCta: 'Профиль GitHub',
     },
     contact: {
@@ -147,14 +147,14 @@ export const COPY: Record<
     hero: {
       greeting: 'Hello!',
       subtitle:
-        'dropt1m is a full-stack & systems developer. The place where web platforms, AI studios, Telegram ecosystems & Rust 3D engines come to life.',
+        'dropt1m is a full-stack & product developer. The place where web platforms, AI studios, Telegram ecosystems & interactive web experiences come to life.',
       cta: 'Contact',
       handNote: 'Need a builder? Let’s talk!',
       bubbleTop: 'Pure craft,',
       bubbleBottom: 'zero shortcuts!',
       tagGithub: 'GitHub',
       tagSites: 'Live Sites',
-      tagLab: 'Rust & AI',
+      tagLab: 'AI & Web3',
     },
     projects: {
       heading: 'Sites & Projects',
@@ -173,16 +173,16 @@ export const COPY: Record<
     about: {
       heading: 'Meet dropt1m',
       lead: 'What does it take to turn an ambitious idea into a real product? Crisp architecture, tactile UI, and relentless shipping.',
-      body: 'I design and engineer end-to-end digital products — from edge-hosted storefronts on Cloudflare Workers and TON Web3 ecosystems to autonomous AI reverse-engineering studios and native Rust 3D engines.',
+      body: 'I design and engineer end-to-end digital products — from edge-hosted storefronts on Cloudflare Workers and TON Web3 ecosystems to interactive brand experiences and autonomous AI reverse-engineering studios.',
       stackTitle: 'Core Stack',
       stacks: [
         { title: 'Frontend & Web', items: 'React 19 · TypeScript · CSS Systems · Vite · Cloudflare Workers' },
         { title: 'Backend & Bots', items: 'Python · FastAPI · Aiogram 3 · SQLAlchemy · TON Connect' },
         { title: 'AI & Automation', items: 'LangGraph · DeepSeek · Ghidra MCP · Playwright' },
-        { title: 'Systems & 3D', items: 'Rust 2024 · wgpu · WGSL Shaders · egui / eframe' },
+        { title: 'Motion & Craft', items: 'Custom SVG Art · Scroll FX · Multi-Lang i18n · Design Tokens' },
       ],
       polaroidCaption: 'dropt1m — indie builder',
-      polaroidSub: 'Web · AI · Rust · TON',
+      polaroidSub: 'Web · AI · Bots · TON',
       githubCta: 'GitHub Profile',
     },
     contact: {

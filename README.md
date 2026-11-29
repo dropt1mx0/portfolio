@@ -1,6 +1,6 @@
 # dropt1m — Portfolio
 
-Personal portfolio website for **dropt1m** showcasing live web platforms, AI tools, Telegram ecosystems, and Rust graphics projects.
+Personal portfolio website for **dropt1m** showcasing live web platforms, AI tools, Telegram ecosystems, and interactive web experiences.
 
 🌐 **Live:** https://dropt1mx0.github.io/portfolio/
 
